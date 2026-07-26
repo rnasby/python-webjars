@@ -41,10 +41,6 @@ class Server:
         self.logger.info("Server configured and ready; See: http://localhost:9000/index.html")
 
     def mount_webjars(self):
-        """
-        Why?: https://www.baeldung.com/maven-webjars
-        Webjars downloaded from: https://mvnrepository.com/artifact/org.webjars.npm. (Click on jar file link)
-        """
         if self.webjars_dir.exists():
             shutil.rmtree(self.webjars_dir)
 

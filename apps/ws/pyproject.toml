@@ -11,7 +11,7 @@ dependencies = [
 package = true
 
 [tool.uv.sources]
-budget = { workspace = true }
+ws = { workspace = true }
 
 [build-system]
 requires = ["uv_build"]

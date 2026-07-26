@@ -10,7 +10,7 @@ dependencies = [
 package = false
 
 [tool.uv.workspace]
-members = ["apps/*", "packages/*"]
+members = ["apps/*"]
 
 [tool.uv.sources]
 ws = { workspace = true }
