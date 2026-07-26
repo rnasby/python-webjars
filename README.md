@@ -11,7 +11,7 @@
    1. Clone project.
    1. In clone dir:
       ```bash
-      uv sync --all-packages
+      uv sync
       uv run --package ws python apps/ws/src/ws/main.py
       ```
    1. Navigate in browser: http://localhost:9000/index.html
